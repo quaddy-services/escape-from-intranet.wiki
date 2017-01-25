@@ -1,6 +1,6 @@
 Welcome to the escape-from-intranet wiki!
 
-javaw -jar escape-from-intranet.jar
+javaw -jar escape-from-intranet-1.1.jar
 
 Logfile: %temp%\escape-from-intranet.log
 
